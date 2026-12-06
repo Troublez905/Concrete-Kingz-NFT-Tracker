@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "name": null,
+  "description": "Concrete Kingz S01 production template. Not minted.",
+  "image": null,
+  "attributes": [],
+  "properties": {
+    "edition_class": null,
+    "character_id": null,
+    "rarity": null,
+    "style_id": null,
+    "edition_serial": null,
+    "recipe_id": null,
+    "source_sha256": null,
+    "game": {
+      "game_id": "dopeboys-street-shooter",
+      "implementation_status": "design-only",
+      "ability_variant_id": null,
+      "balance_version": null,
+      "stats": {
+        "health": null,
+        "move_speed": null,
+        "paint_capacity": null,
+        "reload_seconds": null,
+        "ability_cooldown_seconds": null,
+        "ability_duration_seconds": null
+      }
+    }
+  }
+}

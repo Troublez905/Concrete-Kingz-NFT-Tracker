@@ -1,0 +1,322 @@
+[
+  {
+    "id": "T001",
+    "name": "Ink-Washed Enamel",
+    "slot": "Head",
+    "rarity": "Common",
+    "description": "Ink-Washed Enamel; restrained worn material, one paint accent. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T002",
+    "name": "Porcelain Wildstyle Inlay",
+    "slot": "Head",
+    "rarity": "Rare",
+    "description": "Porcelain Wildstyle Inlay; original handstyle and two contrasting materials. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T003",
+    "name": "Anodized Crown-Map",
+    "slot": "Head",
+    "rarity": "Ultra Rare",
+    "description": "Anodized Crown-Map; sculptural graffiti or music detail with readable negative space. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T004",
+    "name": "Liquid-Chrome Masterpiece",
+    "slot": "Head",
+    "rarity": "Legendary",
+    "description": "Liquid-Chrome Masterpiece; bespoke physical relief and controlled translucent accents; preserve source silhouette. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T005",
+    "name": "Writer's Work Jacket",
+    "slot": "Body",
+    "rarity": "Common",
+    "description": "Writer's Work Jacket; restrained worn material, one paint accent. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T006",
+    "name": "Blackbook Varsity",
+    "slot": "Body",
+    "rarity": "Rare",
+    "description": "Blackbook Varsity; original handstyle and two contrasting materials. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T007",
+    "name": "Mixtape Technical Vest",
+    "slot": "Body",
+    "rarity": "Ultra Rare",
+    "description": "Mixtape Technical Vest; sculptural graffiti or music detail with readable negative space. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T008",
+    "name": "Relief-Mural Opera Coat",
+    "slot": "Body",
+    "rarity": "Legendary",
+    "description": "Relief-Mural Opera Coat; bespoke physical relief and controlled translucent accents; preserve source silhouette. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T009",
+    "name": "Painter Cargo",
+    "slot": "Legs",
+    "rarity": "Common",
+    "description": "Painter Cargo; restrained worn material, one paint accent. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T010",
+    "name": "Subway Stitch Cargo",
+    "slot": "Legs",
+    "rarity": "Rare",
+    "description": "Subway Stitch Cargo; original handstyle and two contrasting materials. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T011",
+    "name": "Battle-Cypher Patchwork",
+    "slot": "Legs",
+    "rarity": "Ultra Rare",
+    "description": "Battle-Cypher Patchwork; sculptural graffiti or music detail with readable negative space. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T012",
+    "name": "Torn-Poster Sculpted Panels",
+    "slot": "Legs",
+    "rarity": "Legendary",
+    "description": "Torn-Poster Sculpted Panels; bespoke physical relief and controlled translucent accents; preserve source silhouette. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T013",
+    "name": "Curb Sole",
+    "slot": "Feet",
+    "rarity": "Common",
+    "description": "Curb Sole; restrained worn material, one paint accent. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T014",
+    "name": "Fat-Cap Airsole",
+    "slot": "Feet",
+    "rarity": "Rare",
+    "description": "Fat-Cap Airsole; original handstyle and two contrasting materials. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T015",
+    "name": "Record-Groove Hi-Top",
+    "slot": "Feet",
+    "rarity": "Ultra Rare",
+    "description": "Record-Groove Hi-Top; sculptural graffiti or music detail with readable negative space. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T016",
+    "name": "Translucent Paint-Wave Sole",
+    "slot": "Feet",
+    "rarity": "Legendary",
+    "description": "Translucent Paint-Wave Sole; bespoke physical relief and controlled translucent accents; preserve source silhouette. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T017",
+    "name": "Corner Shop Blister",
+    "slot": "Background Packaging",
+    "rarity": "Common",
+    "description": "Corner Shop Blister; restrained worn material, one paint accent. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T018",
+    "name": "Wheatpaste Gallery Box",
+    "slot": "Background Packaging",
+    "rarity": "Rare",
+    "description": "Wheatpaste Gallery Box; original handstyle and two contrasting materials. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T019",
+    "name": "Subway Window Collector Box",
+    "slot": "Background Packaging",
+    "rarity": "Ultra Rare",
+    "description": "Subway Window Collector Box; sculptural graffiti or music detail with readable negative space. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T020",
+    "name": "Museum Crate With Resin Frame",
+    "slot": "Background Packaging",
+    "rarity": "Legendary",
+    "description": "Museum Crate With Resin Frame; bespoke physical relief and controlled translucent accents; preserve source silhouette. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T021",
+    "name": "Pocket Blackbook",
+    "slot": "Accessory",
+    "rarity": "Common",
+    "description": "Pocket Blackbook; restrained worn material, one paint accent. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T022",
+    "name": "Vinyl Crate",
+    "slot": "Accessory",
+    "rarity": "Rare",
+    "description": "Vinyl Crate; original handstyle and two contrasting materials. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T023",
+    "name": "Portable Sampler Rig",
+    "slot": "Accessory",
+    "rarity": "Ultra Rare",
+    "description": "Portable Sampler Rig; sculptural graffiti or music detail with readable negative space. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T024",
+    "name": "Turntable Spray-Scepter",
+    "slot": "Accessory",
+    "rarity": "Legendary",
+    "description": "Turntable Spray-Scepter; bespoke physical relief and controlled translucent accents; preserve source silhouette. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T025",
+    "name": "Smoke Shop Frames",
+    "slot": "Glasses",
+    "rarity": "Common",
+    "description": "Smoke Shop Frames; restrained worn material, one paint accent. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T026",
+    "name": "Chrome Marker Frames",
+    "slot": "Glasses",
+    "rarity": "Rare",
+    "description": "Chrome Marker Frames; original handstyle and two contrasting materials. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T027",
+    "name": "Stencil Negative-Space Visor",
+    "slot": "Glasses",
+    "rarity": "Ultra Rare",
+    "description": "Stencil Negative-Space Visor; sculptural graffiti or music detail with readable negative space. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T028",
+    "name": "Prismatic Vinyl-Lens Shades",
+    "slot": "Glasses",
+    "rarity": "Legendary",
+    "description": "Prismatic Vinyl-Lens Shades; bespoke physical relief and controlled translucent accents; preserve source silhouette. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T029",
+    "name": "Writer Cap",
+    "slot": "Hats",
+    "rarity": "Common",
+    "description": "Writer Cap; restrained worn material, one paint accent. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T030",
+    "name": "Nozzle Rack Crown",
+    "slot": "Hats",
+    "rarity": "Rare",
+    "description": "Nozzle Rack Crown; original handstyle and two contrasting materials. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T031",
+    "name": "Reel-to-Reel Headpiece",
+    "slot": "Hats",
+    "rarity": "Ultra Rare",
+    "description": "Reel-to-Reel Headpiece; sculptural graffiti or music detail with readable negative space. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T032",
+    "name": "Sculpted Wildstyle Crown",
+    "slot": "Hats",
+    "rarity": "Legendary",
+    "description": "Sculpted Wildstyle Crown; bespoke physical relief and controlled translucent accents; preserve source silhouette. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T033",
+    "name": "Paint-Dipped Gloves",
+    "slot": "Hands",
+    "rarity": "Common",
+    "description": "Paint-Dipped Gloves; restrained worn material, one paint accent. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T034",
+    "name": "Crossfader Grip Gloves",
+    "slot": "Hands",
+    "rarity": "Rare",
+    "description": "Crossfader Grip Gloves; original handstyle and two contrasting materials. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T035",
+    "name": "Chrome Ink Knuckles",
+    "slot": "Hands",
+    "rarity": "Ultra Rare",
+    "description": "Chrome Ink Knuckles; sculptural graffiti or music detail with readable negative space. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T036",
+    "name": "Resin Pour Gauntlets",
+    "slot": "Hands",
+    "rarity": "Legendary",
+    "description": "Resin Pour Gauntlets; bespoke physical relief and controlled translucent accents; preserve source silhouette. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T037",
+    "name": "Canvas Sleeves",
+    "slot": "Arms",
+    "rarity": "Common",
+    "description": "Canvas Sleeves; restrained worn material, one paint accent. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T038",
+    "name": "Stencil Registration Sleeves",
+    "slot": "Arms",
+    "rarity": "Rare",
+    "description": "Stencil Registration Sleeves; original handstyle and two contrasting materials. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T039",
+    "name": "Speaker-Grille Cuffs",
+    "slot": "Arms",
+    "rarity": "Ultra Rare",
+    "description": "Speaker-Grille Cuffs; sculptural graffiti or music detail with readable negative space. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  },
+  {
+    "id": "T040",
+    "name": "Raised Mural Relief Sleeves",
+    "slot": "Arms",
+    "rarity": "Legendary",
+    "description": "Raised Mural Relief Sleeves; bespoke physical relief and controlled translucent accents; preserve source silhouette. Match character anchors; no unlicensed artist tags or brands.",
+    "status": "planned"
+  }
+]

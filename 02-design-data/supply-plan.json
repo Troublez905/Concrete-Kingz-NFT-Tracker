@@ -1,0 +1,9 @@
+{
+  "status": "planning-not-minted",
+  "total": 2500,
+  "genesis": {"total":404,"rare":287,"ultraRare":90,"legendary":27},
+  "standard": {"total":2096,"common":1400,"rare":500,"ultraRare":170,"legendary":26},
+  "reserve_additional": 0,
+  "assignment": "Create exact quota entries, validate recipes, shuffle without replacement before token ID assignment. No random per-slot roll may override these edition-class quotas.",
+  "reveal": "Select and document an auditable reveal mechanism before release; no final seed or token mapping exists yet."
+}
